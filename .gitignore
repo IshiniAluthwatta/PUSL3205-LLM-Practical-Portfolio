@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+rag_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+secrets.json
+*.pem
+*.key
+
+# Local databases and vector stores
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+chroma_store/
+
+# Large model files and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+checkpoint-*/
+
+# Local automation data
+.n8n/
+n8n_data/
+
+# Temporary files and logs
+*.log
+*.tmp
+temp/
+.cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
