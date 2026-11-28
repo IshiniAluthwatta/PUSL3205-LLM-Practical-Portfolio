@@ -26,7 +26,7 @@ and learning outcomes.
 | Lab | Laboratory Activity | Status |
 |---|---|---|
 | 01 | [Sentiment Analysis Using Traditional Machine Learning](./Lab-01-Sentiment-Analysis/) | Completed |
-| 02 | [AI in Everyday Challenges](./Lab-02-AI-Everyday-Challenges/) | Pending |
+| 02 | [AI in Everyday Challenges](./Lab-02-AI-Everyday-Challenges/) | Completed |
 | 03 | [Developing a Tiny Transformer Language Model](./Lab-03-Tiny-Transformer/) | Pending |
 | 04 | [Fine-Tuning an LLM Using LoRA/QLoRA](./Lab-04-LLM-Fine-Tuning/) | Pending |
 | 05 | [RAG Architecture](./Lab-05-RAG-Architecture/) | Pending |
