@@ -11,6 +11,18 @@
 | Product Name | CampusFlow AI |
 | LLM Tool | ChatGPT |
 
+### Individual Activity Declaration
+
+The original laboratory activity was designed as a group
+exercise. This portfolio documents the activity as an
+individual submission under the reported lecturer guidance.
+
+Group 05 - The Busy Student was selected as the challenge
+for the individual practical activity.
+
+AI usage and external technical and documentation assistance
+are disclosed in the relevant sections of this portfolio.
+
 ## 1. Introduction
 
 This laboratory explores the use of Large Language Models as product-development partners to address everyday challenges experienced by university students.
