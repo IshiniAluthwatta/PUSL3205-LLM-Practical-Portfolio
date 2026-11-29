@@ -1,0 +1,2 @@
+experiment,parameters,attention_heads,transformer_layers,embedding_dimension,epochs,initial_validation_loss,final_validation_loss,initial_validation_perplexity,final_validation_perplexity,loss_reduction_percentage,perplexity_reduction_percentage,generalisation_gap,best_epoch,training_duration_seconds
+A - Baseline Transformer,80844,2,2,64,15,4.496369218826294,1.5533163487911223,89.6908914061082,4.72712099847316,65.45398580064581,94.72954173566033,-0.0012275278568267822,15,12.066480403000241

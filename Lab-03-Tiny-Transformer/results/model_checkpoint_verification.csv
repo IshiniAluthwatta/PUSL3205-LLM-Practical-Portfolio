@@ -1,0 +1,4 @@
+Experiment,Filename,File Size (Bytes),Required Keys Present,Vocabulary Match,Status
+A - Baseline,baseline_model.pt,334013,True,True,Pass
+B - More Heads,heads_model.pt,333911,True,True,Pass
+C - More Layers,layers_model.pt,609129,True,True,Pass

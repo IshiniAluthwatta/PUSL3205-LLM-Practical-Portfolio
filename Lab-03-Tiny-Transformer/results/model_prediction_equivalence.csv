@@ -1,0 +1,4 @@
+Experiment,Maximum Logit Difference,Logits Match,Predictions Match,Status
+A - Baseline,0.0,True,True,Pass
+B - More Heads,0.0,True,True,Pass
+C - More Layers,0.0,True,True,Pass

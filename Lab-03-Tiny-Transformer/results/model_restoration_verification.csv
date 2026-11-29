@@ -1,0 +1,4 @@
+Experiment,Parameters,Attention Heads,Transformer Layers,Device,Restoration Status
+A - Baseline,80844,2,2,cuda:0,Pass
+B - More Heads,80844,4,2,cuda:0,Pass
+C - More Layers,147788,2,4,cuda:0,Pass

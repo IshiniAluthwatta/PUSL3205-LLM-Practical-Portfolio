@@ -1,0 +1,24 @@
+experiment,attention_heads,transformer_layers,prompt,temperature,generation_seed,generated_characters,generated_text
+A - Baseline,2,2,Once upon a time,1.0,42,300,"Once upon a time,
+
+A named and little went it to the coully and twought the felt.
+
+The explons. Lily crally sais. Casked eard arus beher if could. He youdden.
+
+What wan twe a lokited clong how afted and seeps a nime somesmill the sumporrial other tarty and and did the suppy: run. 
+
+""The a and tomake in and to saw y"
+B - More Heads,4,2,Once upon a time,1.0,42,300,"Once upon a time, there bloon?"" Lila spey tix Tom him garly and, wouldy the weret hilyse took a fork. Tillows have hine heard arut beht. 
+
+The sees, orroded find a sudde weredso it it the bluake. The sparrows a noed and smill the sume wriarroming take Lily and Ben the sup?"": ""Y€. 
+
+""The a and tomp, yirl sways saw a"
+C - More Layers,2,4,Once upon a time,1.0,42,300,"Once upon a time, there beaut?"" 
+
+Tick and in the house, louds. 
+
+""Lily, cheret toll, seon. Everyore crallors. It saided each around her ind And happored int.
+
+Whear was were so it is frry. The felt and seens and said, ""Wet torv, tome?""
+
+Back insitarty's in things the surch: she whoole. I and took, yirl sweat saw a"
