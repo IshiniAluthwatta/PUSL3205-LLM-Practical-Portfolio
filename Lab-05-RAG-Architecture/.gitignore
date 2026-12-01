@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+*.sqlite
+*.sqlite3
+*.db
+rag_env/
+chroma_db/
+uploads/
+
+# Local university source documents
+documents/*.pdf
+# Local credentials
+credentials/
+secrets/
+
+# Internal setup record
+results/environment_setup.json

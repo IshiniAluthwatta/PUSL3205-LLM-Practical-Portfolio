@@ -1,0 +1,7 @@
+﻿condition,total_cases,answerable_cases,unanswerable_cases,fully_correct_cases,partially_correct_cases,incorrect_cases,human_correctness_avg,human_citation_support_avg,answerable_correctness_avg,answerable_citation_support_avg,unanswerable_abstention_avg,correct_abstentions
+english_baseline,10,8,2,9,0,1,0.9,0.9,0.875,0.875,1.0,2
+sinhala_direct,10,8,2,1,0,9,0.1,0.0,0.125,0.0,0.0,0
+sinhala_translated,10,8,2,0,0,10,0.0,0.05,0.0,0.0625,0.0,0
+tamil_direct,10,8,2,1,0,9,0.1,0.1,0.125,0.125,0.0,0
+tamil_translated,10,8,2,1,1,8,0.15,0.05,0.1875,0.0625,0.0,0
+overall,50,40,10,12,1,37,0.25,0.22,0.2625,0.225,0.2,2

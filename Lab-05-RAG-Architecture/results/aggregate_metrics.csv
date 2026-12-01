@@ -1,0 +1,6 @@
+condition,total_cases,successful_runs,failed_runs,answerable_cases,unanswerable_cases,mean_recall@5,mrr,mean_latency_ms,human_correctness_avg,human_citation_support_avg,unanswerable_abstention_avg
+english_baseline,10,10,0,8,2,0.875,0.5875,19480.18,PENDING_REVIEW,PENDING_REVIEW,PENDING_REVIEW
+sinhala_direct,10,10,0,8,2,0.875,0.525,27873.96,PENDING_REVIEW,PENDING_REVIEW,PENDING_REVIEW
+sinhala_translated,10,10,0,8,2,0.375,0.275,32213.83,PENDING_REVIEW,PENDING_REVIEW,PENDING_REVIEW
+tamil_direct,10,10,0,8,2,0.75,0.5042,27124.16,PENDING_REVIEW,PENDING_REVIEW,PENDING_REVIEW
+tamil_translated,10,10,0,8,2,0.875,0.4875,24787.51,PENDING_REVIEW,PENDING_REVIEW,PENDING_REVIEW

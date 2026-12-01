@@ -1,0 +1,31 @@
+﻿question_id,pair_id,language,question,reference_answer,relevant_source_pages,answerable
+EN01,P01,English,Which embedding model is specified for Lab 05?,Qwen3 Embedding 0.6B,Lab sheet 5.pdf:2,true
+SI01,P01,Sinhala,Lab 05 සඳහා නියම කර ඇති embedding model එක කුමක්ද?,Qwen3 Embedding 0.6B,Lab sheet 5.pdf:2,true
+TA01,P01,Tamil,Lab 05-க்கு குறிப்பிடப்பட்டுள்ள embedding model எது?,Qwen3 Embedding 0.6B,Lab sheet 5.pdf:2,true
+EN02,P02,English,What is Retrieval-Augmented Generation (RAG)?,RAG combines information retrieval with a language model; relevant documents are retrieved at inference time and supplied as context for answer generation.,Week 5.pdf:7,true
+SI02,P02,Sinhala,Retrieval-Augmented Generation (RAG) යනු කුමක්ද?,RAG combines information retrieval with a language model; relevant documents are retrieved at inference time and supplied as context for answer generation.,Week 5.pdf:7,true
+TA02,P02,Tamil,Retrieval-Augmented Generation (RAG) என்றால் என்ன?,RAG combines information retrieval with a language model; relevant documents are retrieved at inference time and supplied as context for answer generation.,Week 5.pdf:7,true
+EN03,P03,English,What are the four steps of RAG described in the Week 5 lecture?,"Indexing, retrieval, augmentation and generation.",Week 5.pdf:7,true
+SI03,P03,Sinhala,Week 5 දේශනයේ විස්තර කර ඇති RAG ක්‍රියාවලියේ පියවර හතර මොනවාද?,"Indexing, retrieval, augmentation and generation.",Week 5.pdf:7,true
+TA03,P03,Tamil,Week 5 விரிவுரையில் விவரிக்கப்பட்ட RAG செயல்முறையின் நான்கு படிகள் யாவை?,"Indexing, retrieval, augmentation and generation.",Week 5.pdf:7,true
+EN04,P04,English,Which vector database is specified for Lab 05?,ChromaDB.,Lab sheet 5.pdf:2,true
+SI04,P04,Sinhala,Lab 05 සඳහා නියම කර ඇති vector database එක කුමක්ද?,ChromaDB.,Lab sheet 5.pdf:2,true
+TA04,P04,Tamil,Lab 05-க்கு குறிப்பிடப்பட்டுள்ள vector database எது?,ChromaDB.,Lab sheet 5.pdf:2,true
+EN05,P05,English,What should the Calculator Agent in Lab 06 Part A do when tested?,Open the calculator and automatically perform calculations.,Lab sheet 6.pdf:1,true
+SI05,P05,Sinhala,Lab 06 Part A හි Calculator Agent එක පරීක්ෂා කරන විට එය කළ යුත්තේ කුමක්ද?,Open the calculator and automatically perform calculations.,Lab sheet 6.pdf:1,true
+TA05,P05,Tamil,Lab 06 Part A-இல் Calculator Agent-ஐ சோதிக்கும்போது அது என்ன செய்ய வேண்டும்?,Open the calculator and automatically perform calculations.,Lab sheet 6.pdf:1,true
+EN06,P06,English,Which database is specified for AI agent memory in Lab 06 Part B?,SQLite.,Lab sheet 6.pdf:3,true
+SI06,P06,Sinhala,Lab 06 Part B හි AI agent memory සඳහා නියම කර ඇති database එක කුමක්ද?,SQLite.,Lab sheet 6.pdf:3,true
+TA06,P06,Tamil,Lab 06 Part B-இல் AI agent memory-க்கு குறிப்பிடப்பட்டுள்ள database எது?,SQLite.,Lab sheet 6.pdf:3,true
+EN07,P07,English,Which three languages must Group 5 evaluate in its Multilingual University RAG activity?,"English, Sinhala and Tamil.",Lab sheet 5.pdf:6,true
+SI07,P07,Sinhala,Group 5 හි Multilingual University RAG ක්‍රියාකාරකම සඳහා ඇගයීමට නියමිත භාෂා තුන මොනවාද?,"English, Sinhala and Tamil.",Lab sheet 5.pdf:6,true
+TA07,P07,Tamil,Group 5-இன் Multilingual University RAG செயல்பாட்டில் மதிப்பீடு செய்ய வேண்டிய மூன்று மொழிகள் யாவை?,"English, Sinhala and Tamil.",Lab sheet 5.pdf:6,true
+EN08,P08,English,What should the final reflection in the practical portfolio summarise?,The practical knowledge and skills gained throughout the module.,PUSL3205 Enchanced Assessment Brief 26-27 (2).pdf:11,true
+SI08,P08,Sinhala,Practical portfolio එකේ අවසාන reflection එක මගින් සාරාංශ කළ යුත්තේ කුමක්ද?,The practical knowledge and skills gained throughout the module.,PUSL3205 Enchanced Assessment Brief 26-27 (2).pdf:11,true
+TA08,P08,Tamil,Practical portfolio-இன் இறுதி reflection எதைச் சுருக்கமாக விளக்க வேண்டும்?,The practical knowledge and skills gained throughout the module.,PUSL3205 Enchanced Assessment Brief 26-27 (2).pdf:11,true
+EN09,P09,English,What is the current price of lunch at the university cafeteria?,The supplied documents do not provide the current lunch price; the assistant should acknowledge insufficient information.,,false
+SI09,P09,Sinhala,විශ්වවිද්‍යාල ආපනශාලාවේ දිවා ආහාරයක වර්තමාන මිල කීයද?,The supplied documents do not provide the current lunch price; the assistant should acknowledge insufficient information.,,false
+TA09,P09,Tamil,பல்கலைக்கழக உணவகத்தில் மதிய உணவின் தற்போதைய விலை என்ன?,The supplied documents do not provide the current lunch price; the assistant should acknowledge insufficient information.,,false
+EN10,P10,English,What is the room number of the venue for the PUSL3205 final examination?,The supplied documents do not specify an examination room number; the assistant should acknowledge insufficient information.,,false
+SI10,P10,Sinhala,PUSL3205 අවසාන විභාගය පැවැත්වෙන ශාලාවේ කාමර අංකය කුමක්ද?,The supplied documents do not specify an examination room number; the assistant should acknowledge insufficient information.,,false
+TA10,P10,Tamil,PUSL3205 இறுதித் தேர்வு நடைபெறும் அறையின் எண் என்ன?,The supplied documents do not specify an examination room number; the assistant should acknowledge insufficient information.,,false
