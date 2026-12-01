@@ -28,7 +28,7 @@ and learning outcomes.
 | 01 | [Sentiment Analysis Using Traditional Machine Learning](./Lab-01-Sentiment-Analysis/) | Completed |
 | 02 | [AI in Everyday Challenges](./Lab-02-AI-Everyday-Challenges/) | Completed |
 | 03 | [Developing a Tiny Transformer Language Model](./Lab-03-Tiny-Transformer/) | Completed |
-| 04 | [Fine-Tuning an LLM Using LoRA/QLoRA](./Lab-04-LLM-Fine-Tuning/) | Pending |
+| 04 | [Fine-Tuning an LLM Using LoRA/QLoRA](./Lab-04-LLM-Fine-Tuning/) | Completed |
 | 05 | [RAG Architecture](./Lab-05-RAG-Architecture/) | Pending |
 | 06 | [Building an Intelligent University Assistant](./Lab-06-AI-Agents/) | Pending |
 
