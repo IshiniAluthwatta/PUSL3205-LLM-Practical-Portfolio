@@ -1,0 +1,31 @@
+Evaluation ID,Split,Evaluation Question,Closest Training ID,Closest Training Question,Similarity,Review Required
+Q006,validation,When does TechPoint Computers start operating on Monday through Saturday?,Q003,Is TechPoint Computers open on Sundays?,0.6364,False
+Q014,validation,Can I buy a pre-owned or refurbished laptop from TechPoint?,Q017,How long is the warranty for a refurbished laptop?,0.4717,False
+Q022,validation,What warranty period applies to second-hand laptops sold by TechPoint?,Q018,What is the warranty duration on brand-new laptops?,0.5299,False
+Q030,validation,Is the diagnostic fee deducted if I go ahead with the repair?,Q067,How long is the warranty on a completed repair?,0.4151,False
+Q038,validation,Which cards can I use when paying at the TechPoint shop?,Q005,How can customers contact TechPoint Computers by phone?,0.4954,False
+Q046,validation,How much will I be charged for standard shipping on a small order?,Q042,How much does shipping cost?,0.5,False
+Q054,validation,Can I return an unopened product if I change my mind?,Q044,Can I order online and collect my item from the store?,0.4381,False
+Q062,validation,Is there a fee for moving files from my old PC to a new computer?,Q058,Can you transfer files from my old computer to a new one?,0.6,False
+Q070,validation,What is the response time for customer support emails?,Q049,What is your return policy for unwanted items?,0.551,False
+Q078,validation,Can you ship orders outside Sri Lanka?,Q034,Can I pay for my online order using PayPal?,0.5063,False
+Q007,test,Are your store doors open on Sunday afternoons?,Q003,Is TechPoint Computers open on Sundays?,0.5714,False
+Q008,test,In which city is the TechPoint retail store located?,Q004,Where is the TechPoint Computers retail store located?,0.7692,False
+Q015,test,Can I purchase computer accessories for my laptop at TechPoint?,Q020,Are computer accessories covered under warranty?,0.5872,False
+Q016,test,Is Windows already installed on your refurbished Windows notebooks?,Q035,Do you offer installment or buy-now-pay-later plans?,0.4211,False
+Q023,test,"If I purchase a refurbished notebook, how many months of warranty coverage will I receive?",Q067,How long is the warranty on a completed repair?,0.3881,False
+Q024,test,Is water damage covered under my laptop warranty?,Q020,Are computer accessories covered under warranty?,0.6316,False
+Q031,test,What is the usual turnaround time for fixing a laptop?,Q018,What is the warranty duration on brand-new laptops?,0.549,False
+Q032,test,Can TechPoint replace a broken display on my notebook?,Q028,Can you upgrade the RAM and SSD on my existing computer?,0.4444,False
+Q039,test,Can I pay for a laptop in monthly instalments?,Q034,Can I pay for my online order using PayPal?,0.5747,False
+Q040,test,Can I use Google Pay at your store checkout?,Q075,Can I trade in an old gaming console for store credit?,0.5417,False
+Q047,test,Can I pick up a purchase directly from the TechPoint store?,Q044,Can I order online and collect my item from the store?,0.5405,False
+Q048,test,What should I bring when I collect my order from the shop?,Q044,Can I order online and collect my item from the store?,0.6182,False
+Q055,test,How soon must I report a faulty device to request an initial replacement assessment?,Q051,How long does it take to process a refund?,0.4194,False
+Q056,test,When will the refunded money appear in my account?,Q028,Can you upgrade the RAM and SSD on my existing computer?,0.4231,False
+Q063,test,Is remote troubleshooting offered for software problems?,Q075,Can I trade in an old gaming console for store credit?,0.4444,False
+Q064,test,Am I responsible for saving a backup of my files before a technician repairs my computer?,Q060,What should I do with my files before bringing a computer in for repair?,0.4151,False
+Q071,test,How do I track the progress of a device currently in for repair?,Q068,How can I check the status of my repair order?,0.5185,False
+Q072,test,Is there a discount available for university students?,Q075,Can I trade in an old gaming console for store credit?,0.4528,False
+Q079,test,Is short-term laptop leasing available for conferences?,Q010,What accessories are available for laptops?,0.4632,False
+Q080,test,Does TechPoint accept second-hand consoles in part-exchange?,Q003,Is TechPoint Computers open on Sundays?,0.4421,False

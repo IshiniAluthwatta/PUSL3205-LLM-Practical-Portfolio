@@ -1,0 +1,12 @@
+Library,Version,Status
+torch,2.14.1+cpu,Available
+transformers,5.22.1,Available
+datasets,4.8.5,Available
+peft,0.21.2,Available
+trl,1.19.0,Available
+accelerate,1.15.0,Available
+bitsandbytes,0.50.2,Available
+numpy,2.4.6,Available
+pandas,2.2.3,Available
+matplotlib,3.10.0,Available
+psutil,5.9.5,Available

@@ -1,0 +1,7 @@
+Measurement,Value
+Original model parameters,361821120.0
+Adapted model parameters,362640320.0
+Trainable parameters,819200.0
+Frozen parameters,361821120.0
+Expected LoRA parameters,819200.0
+Trainable percentage,0.225899

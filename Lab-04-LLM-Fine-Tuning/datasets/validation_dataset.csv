@@ -1,0 +1,11 @@
+id,category,question,answer,split
+Q006,Business operations,When does TechPoint Computers start operating on Monday through Saturday?,TechPoint Computers opens at 9 AM from Monday to Saturday.,validation
+Q014,Products and accessories,Can I buy a pre-owned or refurbished laptop from TechPoint?,"Yes, TechPoint Computers offers new and refurbished laptops.",validation
+Q022,Warranty policies,What warranty period applies to second-hand laptops sold by TechPoint?,Refurbished laptops include a three-month warranty.,validation
+Q030,Repair services,Is the diagnostic fee deducted if I go ahead with the repair?,"A standard diagnostic check costs LKR 1,500. The fee is waived if you proceed with the quoted repair.",validation
+Q038,Payment methods,Which cards can I use when paying at the TechPoint shop?,"TechPoint Computers accepts cash, bank transfers, and debit or credit cards.",validation
+Q046,Delivery and collection,How much will I be charged for standard shipping on a small order?,Delivery charges are not specified. Please contact the store to confirm the shipping fee for your order.,validation
+Q054,Returns and replacements,Can I return an unopened product if I change my mind?,A return policy for unwanted items has not been specified. Please contact the store to confirm the applicable terms.,validation
+Q062,Technical support,Is there a fee for moving files from my old PC to a new computer?,A data transfer service and its price are not specified. Please contact the store for confirmation.,validation
+Q070,Customer service procedures,What is the response time for customer support emails?,A customer service email response time has not been specified. Please contact the store for confirmation.,validation
+Q078,Unknown information handling,Can you ship orders outside Sri Lanka?,International delivery information is not available. Please contact the store for confirmation.,validation

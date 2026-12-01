@@ -1,0 +1,2 @@
+Base Model,Restored Parameters,Restored Trainable Parameters,Verified Adapter Tensors,Verified Adapter Parameters,Tokeniser Prompts Verified,Prediction Tests,Exactly Reproduced Responses,Restoration Duration (Seconds),Available RAM Before Restoration (GiB),Available RAM After Restoration (GiB),Additional Optimiser Updates,Restoration Status
+HuggingFaceTB/SmolLM2-360M-Instruct,362640320,0,128,819200,30,5,5,5.941934164000486,6.935981750488281,6.718868255615234,0,Pass

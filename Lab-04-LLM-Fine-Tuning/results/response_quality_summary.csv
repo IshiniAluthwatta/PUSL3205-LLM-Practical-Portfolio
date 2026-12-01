@@ -1,0 +1,7 @@
+Model,Evaluation Group,Responses,Total Quality Score,Mean Quality Score,Median Quality Score,Minimum Score,Maximum Score,Standard Deviation,Quality Score (%)
+Original,Overall,30,170,5.666666666666667,5.0,3,10,1.8631329442141515,56.666666666666664
+Original,Training,10,58,5.8,5.0,3,10,2.440400695696417,57.99999999999999
+Original,Independent Test,20,112,5.6,5.5,3,9,1.5694450913417908,55.99999999999999
+Fine-tuned,Overall,30,193,6.433333333333334,6.0,5,10,1.3565507307349292,64.33333333333333
+Fine-tuned,Training,10,64,6.4,6.0,5,10,1.429840705968481,64.0
+Fine-tuned,Independent Test,20,129,6.45,6.0,5,10,1.3562719801759993,64.5

@@ -1,0 +1,7 @@
+Model,Evaluation Group,Questions,Mean Generated Tokens,Mean Generation Seconds,Total Generation Seconds,Non-empty Responses,EOS Terminations,Token Limit Reached
+Original,Overall,30,36.8,8.247355403333312,247.4206620999994,30,24,6
+Original,Training,10,46.2,10.92015252909996,109.2015252909996,10,7,3
+Original,Independent Test,20,32.1,6.910956840449989,138.2191368089998,20,17,3
+Fine-tuned,Overall,30,17.766666666666666,4.531800457399913,135.9540137219974,30,30,0
+Fine-tuned,Training,10,19.3,5.378810721300033,53.78810721300033,10,10,0
+Fine-tuned,Independent Test,20,17.0,4.108295325449854,82.16590650899707,20,20,0

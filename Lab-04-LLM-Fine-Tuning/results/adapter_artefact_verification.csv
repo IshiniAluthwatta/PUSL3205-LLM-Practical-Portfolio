@@ -1,0 +1,16 @@
+Verification,Status
+Required adapter files available,Pass
+Base model identifier,Pass
+Base model revision,Pass
+Adapter base model configuration,Pass
+Fine-tuning method,Pass
+LoRA rank,Pass
+LoRA alpha,Pass
+LoRA dropout,Pass
+Target modules,Pass
+Saved adapter tensor count,Pass
+Saved adapter parameter count,Pass
+Adapter precision,Pass
+All adapter values finite,Pass
+Adapter checksum matches evaluation,Pass
+Completed optimiser updates,Pass

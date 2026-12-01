@@ -1,0 +1,81 @@
+﻿id,category,question,answer,split
+Q001,Business operations,What time does TechPoint Computers open?,TechPoint Computers opens at 9 AM from Monday to Saturday.,train
+Q002,Business operations,What are TechPoint Computers' closing hours on weekdays?,TechPoint Computers closes at 6 PM from Monday to Saturday.,train
+Q003,Business operations,Is TechPoint Computers open on Sundays?,"No, TechPoint Computers is closed on Sundays.",train
+Q004,Business operations,Where is the TechPoint Computers retail store located?,"TechPoint Computers is located in Colombo, Sri Lanka. Please contact the store to confirm the exact address.",train
+Q005,Business operations,How can customers contact TechPoint Computers by phone?,A telephone number has not been specified. Please contact the store through a confirmed contact channel.,train
+Q006,Business operations,When does TechPoint Computers start operating on Monday through Saturday?,TechPoint Computers opens at 9 AM from Monday to Saturday.,validation
+Q007,Business operations,Are your store doors open on Sunday afternoons?,"No, TechPoint Computers is closed on Sundays.",test
+Q008,Business operations,In which city is the TechPoint retail store located?,"TechPoint Computers is located in Colombo, Sri Lanka. Please contact the store to confirm the exact address.",test
+Q009,Products and accessories,Do you sell both new and refurbished laptops?,"Yes, TechPoint Computers offers new and refurbished laptops.",train
+Q010,Products and accessories,What accessories are available for laptops?,TechPoint Computers sells computer accessories. Please contact the store to confirm specific accessory availability.,train
+Q011,Products and accessories,Do you sell desktop computers as well as laptops?,"Yes, TechPoint Computers sells both desktop computers and laptops.",train
+Q012,Products and accessories,Do you sell computer monitors?,"Yes, computer monitors are among the products sold by TechPoint Computers. Please confirm current stock with the store.",train
+Q013,Products and accessories,Do laptops come with an operating system pre-installed?,Pre-installed operating system details are not specified. Please contact the store to confirm the configuration of the laptop.,train
+Q014,Products and accessories,Can I buy a pre-owned or refurbished laptop from TechPoint?,"Yes, TechPoint Computers offers new and refurbished laptops.",validation
+Q015,Products and accessories,Can I purchase computer accessories for my laptop at TechPoint?,TechPoint Computers sells computer accessories. Please contact the store to confirm specific accessory availability.,test
+Q016,Products and accessories,Is Windows already installed on your refurbished Windows notebooks?,Pre-installed operating system details are not specified. Please contact the store to confirm the configuration of the laptop.,test
+Q017,Warranty policies,How long is the warranty for a refurbished laptop?,Refurbished laptops include a three-month warranty.,train
+Q018,Warranty policies,What is the warranty duration on brand-new laptops?,New laptops include a standard 12-month warranty.,train
+Q019,Warranty policies,Does the warranty cover accidental drops or liquid damage?,Accidental damage and liquid damage coverage are not specified. Please contact the store to confirm the warranty terms.,train
+Q020,Warranty policies,Are computer accessories covered under warranty?,Computer accessories include a six-month warranty unless otherwise specified.,train
+Q021,Warranty policies,Do I need my receipt to make a warranty claim?,The documents required for a warranty claim are not specified. Please contact the store for confirmation.,train
+Q022,Warranty policies,What warranty period applies to second-hand laptops sold by TechPoint?,Refurbished laptops include a three-month warranty.,validation
+Q023,Warranty policies,"If I purchase a refurbished notebook, how many months of warranty coverage will I receive?",Refurbished laptops include a three-month warranty.,test
+Q024,Warranty policies,Is water damage covered under my laptop warranty?,Accidental damage and liquid damage coverage are not specified. Please contact the store to confirm the warranty terms.,test
+Q025,Repair services,How much does a standard diagnostic check cost?,"A standard diagnostic check costs LKR 1,500. The fee is waived if you proceed with the quoted repair.",train
+Q026,Repair services,How long do typical laptop repairs take?,A standard repair turnaround time has not been specified. Please contact the store for an estimate.,train
+Q027,Repair services,Do you offer screen replacement services for cracked laptops?,TechPoint Computers offers computer repairs. Please contact the store to confirm whether screen replacement is available for your laptop.,train
+Q028,Repair services,Can you upgrade the RAM and SSD on my existing computer?,TechPoint Computers offers computer upgrades. Please contact the store to confirm RAM and SSD compatibility with your device.,train
+Q029,Repair services,Do you provide virus and malware removal?,Computer repair and diagnostic services are available. Please contact the store to confirm whether malware removal is offered.,train
+Q030,Repair services,Is the diagnostic fee deducted if I go ahead with the repair?,"A standard diagnostic check costs LKR 1,500. The fee is waived if you proceed with the quoted repair.",validation
+Q031,Repair services,What is the usual turnaround time for fixing a laptop?,A standard repair turnaround time has not been specified. Please contact the store for an estimate.,test
+Q032,Repair services,Can TechPoint replace a broken display on my notebook?,TechPoint Computers offers computer repairs. Please contact the store to confirm whether screen replacement is available for your laptop.,test
+Q033,Payment methods,What payment methods are accepted in-store?,"TechPoint Computers accepts cash, bank transfers, and debit or credit cards.",train
+Q034,Payment methods,Can I pay for my online order using PayPal?,PayPal is not among the specified payment methods. Please contact the store to confirm whether it is accepted.,train
+Q035,Payment methods,Do you offer installment or buy-now-pay-later plans?,Instalment and buy-now-pay-later options have not been specified. Please contact the store for confirmation.,train
+Q036,Payment methods,Can I pay by bank transfer?,"Yes, bank transfer is one of the accepted payment methods at TechPoint Computers.",train
+Q037,Payment methods,Are Apple Pay and Google Pay supported at the counter?,Apple Pay and Google Pay are not specified as payment methods. Please contact the store to confirm availability.,train
+Q038,Payment methods,Which cards can I use when paying at the TechPoint shop?,"TechPoint Computers accepts cash, bank transfers, and debit or credit cards.",validation
+Q039,Payment methods,Can I pay for a laptop in monthly instalments?,Instalment and buy-now-pay-later options have not been specified. Please contact the store for confirmation.,test
+Q040,Payment methods,Can I use Google Pay at your store checkout?,Apple Pay and Google Pay are not specified as payment methods. Please contact the store to confirm availability.,test
+Q041,Delivery and collection,How long does standard delivery within Sri Lanka take?,Standard delivery within Sri Lanka takes two to five working days.,train
+Q042,Delivery and collection,How much does shipping cost?,Delivery charges are not specified. Please contact the store to confirm the shipping fee for your order.,train
+Q043,Delivery and collection,Do you offer next-day delivery?,Next-day delivery is not specified. Standard delivery takes two to five working days.,train
+Q044,Delivery and collection,Can I order online and collect my item from the store?,"Yes, store collection is available. Please contact the store to arrange collection of your order.",train
+Q045,Delivery and collection,What do I need to bring when collecting an online order?,The documents required for store collection are not specified. Please contact the store for collection instructions.,train
+Q046,Delivery and collection,How much will I be charged for standard shipping on a small order?,Delivery charges are not specified. Please contact the store to confirm the shipping fee for your order.,validation
+Q047,Delivery and collection,Can I pick up a purchase directly from the TechPoint store?,"Yes, store collection is available. Please contact the store to arrange collection of your order.",test
+Q048,Delivery and collection,What should I bring when I collect my order from the shop?,The documents required for store collection are not specified. Please contact the store for collection instructions.,test
+Q049,Returns and replacements,What is your return policy for unwanted items?,A return policy for unwanted items has not been specified. Please contact the store to confirm the applicable terms.,train
+Q050,Returns and replacements,What happens if an item arrives faulty or defective?,Report a defective product within seven calendar days of purchase for an initial replacement assessment.,train
+Q051,Returns and replacements,How long does it take to process a refund?,A refund processing period has not been specified. Please contact the store for confirmation.,train
+Q052,Returns and replacements,Can opened software or digital license keys be returned?,Return terms for opened software and digital licence keys have not been specified. Please contact the store for confirmation.,train
+Q053,Returns and replacements,Are there any restocking fees for returned items?,Restocking fees are not specified. Please contact the store to confirm the terms for your return.,train
+Q054,Returns and replacements,Can I return an unopened product if I change my mind?,A return policy for unwanted items has not been specified. Please contact the store to confirm the applicable terms.,validation
+Q055,Returns and replacements,How soon must I report a faulty device to request an initial replacement assessment?,Report a defective product within seven calendar days of purchase for an initial replacement assessment.,test
+Q056,Returns and replacements,When will the refunded money appear in my account?,A refund processing period has not been specified. Please contact the store for confirmation.,test
+Q057,Technical support,Do you offer free initial setup help for new laptops?,Free initial laptop setup is not specified. Please contact the store to confirm whether setup assistance is available.,train
+Q058,Technical support,Can you transfer files from my old computer to a new one?,A data transfer service and its price are not specified. Please contact the store for confirmation.,train
+Q059,Technical support,Do you provide remote technical support?,Remote technical support is not specified. Please contact the store to confirm whether it is available.,train
+Q060,Technical support,What should I do with my files before bringing a computer in for repair?,Customers are responsible for backing up their data before submitting a computer for repair.,train
+Q061,Technical support,Does TechPoint offer computer diagnostics and hardware upgrades?,"Yes, TechPoint Computers offers computer diagnostics, repairs and upgrades.",train
+Q062,Technical support,Is there a fee for moving files from my old PC to a new computer?,A data transfer service and its price are not specified. Please contact the store for confirmation.,validation
+Q063,Technical support,Is remote troubleshooting offered for software problems?,Remote technical support is not specified. Please contact the store to confirm whether it is available.,test
+Q064,Technical support,Am I responsible for saving a backup of my files before a technician repairs my computer?,Customers are responsible for backing up their data before submitting a computer for repair.,test
+Q065,Customer service procedures,How do I submit a formal customer complaint?,A formal complaint procedure has not been specified. Please contact the store to confirm how to submit a complaint.,train
+Q066,Customer service procedures,How quickly does customer service respond to emails?,A customer service email response time has not been specified. Please contact the store for confirmation.,train
+Q067,Customer service procedures,How long is the warranty on a completed repair?,Repairs include a 30-day warranty for the repaired issue.,train
+Q068,Customer service procedures,How can I check the status of my repair order?,A repair tracking procedure has not been specified. Please contact the store for an update on your repair.,train
+Q069,Customer service procedures,Do you offer student or educator discounts?,Student and educator discounts are not specified. Please contact the store to confirm whether any discounts are available.,train
+Q070,Customer service procedures,What is the response time for customer support emails?,A customer service email response time has not been specified. Please contact the store for confirmation.,validation
+Q071,Customer service procedures,How do I track the progress of a device currently in for repair?,A repair tracking procedure has not been specified. Please contact the store for an update on your repair.,test
+Q072,Customer service procedures,Is there a discount available for university students?,Student and educator discounts are not specified. Please contact the store to confirm whether any discounts are available.,test
+Q073,Unknown information handling,Do you offer international delivery?,International delivery information is not available. Please contact the store for confirmation.,train
+Q074,Unknown information handling,Do you provide on-site corporate IT maintenance contracts?,Information on on-site corporate IT maintenance contracts is not available. Please contact the store for confirmation.,train
+Q075,Unknown information handling,Can I trade in an old gaming console for store credit?,Information regarding gaming console trade-ins is not available. Please contact the store for confirmation.,train
+Q076,Unknown information handling,Do you rent out laptops for short-term events?,Laptop rental information is not available. Please contact the store for confirmation.,train
+Q077,Unknown information handling,Are custom liquid-cooled PC builds offered?,Information on custom liquid-cooled PC builds is not available. Please contact the store for confirmation.,train
+Q078,Unknown information handling,Can you ship orders outside Sri Lanka?,International delivery information is not available. Please contact the store for confirmation.,validation
+Q079,Unknown information handling,Is short-term laptop leasing available for conferences?,Laptop rental information is not available. Please contact the store for confirmation.,test
+Q080,Unknown information handling,Does TechPoint accept second-hand consoles in part-exchange?,Information regarding gaming console trade-ins is not available. Please contact the store for confirmation.,test

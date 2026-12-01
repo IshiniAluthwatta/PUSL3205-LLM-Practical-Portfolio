@@ -1,0 +1,21 @@
+id,category,question,answer,split
+Q007,Business operations,Are your store doors open on Sunday afternoons?,"No, TechPoint Computers is closed on Sundays.",test
+Q008,Business operations,In which city is the TechPoint retail store located?,"TechPoint Computers is located in Colombo, Sri Lanka. Please contact the store to confirm the exact address.",test
+Q015,Products and accessories,Can I purchase computer accessories for my laptop at TechPoint?,TechPoint Computers sells computer accessories. Please contact the store to confirm specific accessory availability.,test
+Q016,Products and accessories,Is Windows already installed on your refurbished Windows notebooks?,Pre-installed operating system details are not specified. Please contact the store to confirm the configuration of the laptop.,test
+Q023,Warranty policies,"If I purchase a refurbished notebook, how many months of warranty coverage will I receive?",Refurbished laptops include a three-month warranty.,test
+Q024,Warranty policies,Is water damage covered under my laptop warranty?,Accidental damage and liquid damage coverage are not specified. Please contact the store to confirm the warranty terms.,test
+Q031,Repair services,What is the usual turnaround time for fixing a laptop?,A standard repair turnaround time has not been specified. Please contact the store for an estimate.,test
+Q032,Repair services,Can TechPoint replace a broken display on my notebook?,TechPoint Computers offers computer repairs. Please contact the store to confirm whether screen replacement is available for your laptop.,test
+Q039,Payment methods,Can I pay for a laptop in monthly instalments?,Instalment and buy-now-pay-later options have not been specified. Please contact the store for confirmation.,test
+Q040,Payment methods,Can I use Google Pay at your store checkout?,Apple Pay and Google Pay are not specified as payment methods. Please contact the store to confirm availability.,test
+Q047,Delivery and collection,Can I pick up a purchase directly from the TechPoint store?,"Yes, store collection is available. Please contact the store to arrange collection of your order.",test
+Q048,Delivery and collection,What should I bring when I collect my order from the shop?,The documents required for store collection are not specified. Please contact the store for collection instructions.,test
+Q055,Returns and replacements,How soon must I report a faulty device to request an initial replacement assessment?,Report a defective product within seven calendar days of purchase for an initial replacement assessment.,test
+Q056,Returns and replacements,When will the refunded money appear in my account?,A refund processing period has not been specified. Please contact the store for confirmation.,test
+Q063,Technical support,Is remote troubleshooting offered for software problems?,Remote technical support is not specified. Please contact the store to confirm whether it is available.,test
+Q064,Technical support,Am I responsible for saving a backup of my files before a technician repairs my computer?,Customers are responsible for backing up their data before submitting a computer for repair.,test
+Q071,Customer service procedures,How do I track the progress of a device currently in for repair?,A repair tracking procedure has not been specified. Please contact the store for an update on your repair.,test
+Q072,Customer service procedures,Is there a discount available for university students?,Student and educator discounts are not specified. Please contact the store to confirm whether any discounts are available.,test
+Q079,Unknown information handling,Is short-term laptop leasing available for conferences?,Laptop rental information is not available. Please contact the store for confirmation.,test
+Q080,Unknown information handling,Does TechPoint accept second-hand consoles in part-exchange?,Information regarding gaming console trade-ins is not available. Please contact the store for confirmation.,test

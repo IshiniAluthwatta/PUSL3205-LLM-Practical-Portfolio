@@ -1,0 +1,27 @@
+Verification,Status
+Original dataset contains 80 records,Pass
+Original dataset IDs are unique,Pass
+Dataset allocation is correct,Pass
+Individual dataset subsets match master,Pass
+Original dataset inventory integrity,Pass
+Completed training epochs,Pass
+Completed optimiser updates,Pass
+Original model response records,Pass
+Fine-tuned model response records,Pass
+Paired response records,Pass
+Identical evaluation identifiers,Pass
+Paired response content preserved,Pass
+Structured assessment records,Pass
+One assessment per question and model,Pass
+Original assessed response content preserved,Pass
+All 300 quality scores valid,Pass
+Assessment total scores consistent,Pass
+Quality summary calculations consistent,Pass
+Saved adapter tensor count,Pass
+Saved adaptation parameter count,Pass
+Saved adapter parameters finite,Pass
+Saved adapter checksum matches evaluation,Pass
+Restoration prediction tests completed,Pass
+Five generated responses reproduced,Pass
+Restoration required no additional updates,Pass
+Recorded restoration status,Pass

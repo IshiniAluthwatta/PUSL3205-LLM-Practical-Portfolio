@@ -1,0 +1,12 @@
+{
+  "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "base_model_revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "fine_tuning_method": "LoRA",
+  "precision": "FP32",
+  "quantisation": false,
+  "training_device": "cpu",
+  "training_epochs": 2,
+  "optimiser_updates": 50,
+  "trainable_parameters": 819200,
+  "seed": 42
+}

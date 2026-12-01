@@ -1,0 +1,14 @@
+{
+  "train_runtime": 389.2833,
+  "train_samples_per_second": 0.257,
+  "train_steps_per_second": 0.128,
+  "total_flos": 15228876614400.0,
+  "train_loss": 1.6578135776519776,
+  "epoch": 2.0,
+  "measured_training_duration_seconds": 390.09521390700047,
+  "initial_validation_loss": 2.0685830116271973,
+  "completed_optimiser_updates": 50,
+  "completed_epochs": 2.0,
+  "available_ram_before_gib": 6.976158142089844,
+  "available_ram_after_gib": 6.9751129150390625
+}

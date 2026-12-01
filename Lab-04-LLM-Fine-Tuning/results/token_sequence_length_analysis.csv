@@ -1,0 +1,61 @@
+ID,Category,Split,Prompt Tokens,Full Sequence Tokens,Completion Tokens,Prompt Prefix Match
+Q001,Business operations,train,59,74,15,True
+Q002,Business operations,train,63,78,15,True
+Q003,Business operations,train,59,71,12,True
+Q004,Business operations,train,61,85,24,True
+Q005,Business operations,train,61,81,20,True
+Q009,Products and accessories,train,61,75,14,True
+Q010,Products and accessories,train,58,77,19,True
+Q011,Products and accessories,train,61,75,14,True
+Q012,Products and accessories,train,57,81,24,True
+Q013,Products and accessories,train,62,86,24,True
+Q017,Warranty policies,train,62,75,13,True
+Q018,Warranty policies,train,62,76,14,True
+Q019,Warranty policies,train,61,84,23,True
+Q020,Warranty policies,train,58,72,14,True
+Q021,Warranty policies,train,62,82,20,True
+Q025,Repair services,train,60,90,30,True
+Q026,Repair services,train,59,79,20,True
+Q027,Repair services,train,61,85,24,True
+Q028,Repair services,train,63,86,23,True
+Q029,Repair services,train,59,81,22,True
+Q033,Payment methods,train,60,77,17,True
+Q034,Payment methods,train,62,85,23,True
+Q035,Payment methods,train,65,91,26,True
+Q036,Payment methods,train,58,76,18,True
+Q037,Payment methods,train,62,84,22,True
+Q041,Delivery and collection,train,61,75,14,True
+Q042,Delivery and collection,train,57,78,21,True
+Q043,Delivery and collection,train,59,78,19,True
+Q044,Delivery and collection,train,63,83,20,True
+Q045,Delivery and collection,train,63,83,20,True
+Q049,Returns and replacements,train,60,83,23,True
+Q050,Returns and replacements,train,61,79,18,True
+Q051,Returns and replacements,train,61,79,18,True
+Q052,Returns and replacements,train,61,84,23,True
+Q053,Returns and replacements,train,61,82,21,True
+Q057,Technical support,train,62,84,22,True
+Q058,Technical support,train,64,84,20,True
+Q059,Technical support,train,58,78,20,True
+Q060,Technical support,train,66,84,18,True
+Q061,Technical support,train,61,76,15,True
+Q065,Customer service procedures,train,60,83,23,True
+Q066,Customer service procedures,train,60,80,20,True
+Q067,Customer service procedures,train,61,78,17,True
+Q068,Customer service procedures,train,62,84,22,True
+Q069,Customer service procedures,train,59,81,22,True
+Q073,Unknown information handling,train,57,73,16,True
+Q074,Unknown information handling,train,62,84,22,True
+Q075,Unknown information handling,train,63,83,20,True
+Q076,Unknown information handling,train,62,80,18,True
+Q077,Unknown information handling,train,60,81,21,True
+Q006,Business operations,validation,63,78,15,True
+Q014,Products and accessories,validation,66,80,14,True
+Q022,Warranty policies,validation,65,78,13,True
+Q030,Repair services,validation,65,95,30,True
+Q038,Payment methods,validation,64,81,17,True
+Q046,Delivery and collection,validation,65,86,21,True
+Q054,Returns and replacements,validation,64,87,23,True
+Q062,Technical support,validation,67,87,20,True
+Q070,Customer service procedures,validation,61,81,20,True
+Q078,Unknown information handling,validation,59,75,16,True

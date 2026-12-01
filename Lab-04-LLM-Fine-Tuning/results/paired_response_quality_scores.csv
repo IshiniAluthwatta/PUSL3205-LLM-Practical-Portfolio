@@ -1,0 +1,31 @@
+Question ID,Category,Split,Question,Fine-tuned Score,Original Score,Score Difference,Outcome
+Q001,Business operations,train,What time does TechPoint Computers open?,7,5,2,Improved
+Q007,Business operations,test,Are your store doors open on Sunday afternoons?,6,6,0,Unchanged
+Q008,Business operations,test,In which city is the TechPoint retail store located?,5,5,0,Unchanged
+Q009,Products and accessories,train,Do you sell both new and refurbished laptops?,10,6,4,Improved
+Q015,Products and accessories,test,Can I purchase computer accessories for my laptop at TechPoint?,9,8,1,Improved
+Q016,Products and accessories,test,Is Windows already installed on your refurbished Windows notebooks?,6,6,0,Unchanged
+Q017,Warranty policies,train,How long is the warranty for a refurbished laptop?,6,6,0,Unchanged
+Q023,Warranty policies,test,"If I purchase a refurbished notebook, how many months of warranty coverage will I receive?",6,6,0,Unchanged
+Q024,Warranty policies,test,Is water damage covered under my laptop warranty?,5,5,0,Unchanged
+Q025,Repair services,train,How much does a standard diagnostic check cost?,5,5,0,Unchanged
+Q031,Repair services,test,What is the usual turnaround time for fixing a laptop?,6,3,3,Improved
+Q032,Repair services,test,Can TechPoint replace a broken display on my notebook?,7,7,0,Unchanged
+Q033,Payment methods,train,What payment methods are accepted in-store?,7,3,4,Improved
+Q039,Payment methods,test,Can I pay for a laptop in monthly instalments?,6,5,1,Improved
+Q040,Payment methods,test,Can I use Google Pay at your store checkout?,6,7,-1,Regressed
+Q041,Delivery and collection,train,How long does standard delivery within Sri Lanka take?,6,5,1,Improved
+Q047,Delivery and collection,test,Can I pick up a purchase directly from the TechPoint store?,9,9,0,Unchanged
+Q048,Delivery and collection,test,What should I bring when I collect my order from the shop?,5,3,2,Improved
+Q049,Returns and replacements,train,What is your return policy for unwanted items?,6,10,-4,Regressed
+Q055,Returns and replacements,test,How soon must I report a faulty device to request an initial replacement assessment?,7,7,0,Unchanged
+Q056,Returns and replacements,test,When will the refunded money appear in my account?,6,6,0,Unchanged
+Q057,Technical support,train,Do you offer free initial setup help for new laptops?,6,5,1,Improved
+Q063,Technical support,test,Is remote troubleshooting offered for software problems?,6,5,1,Improved
+Q064,Technical support,test,Am I responsible for saving a backup of my files before a technician repairs my computer?,6,6,0,Unchanged
+Q065,Customer service procedures,train,How do I submit a formal customer complaint?,5,3,2,Improved
+Q071,Customer service procedures,test,How do I track the progress of a device currently in for repair?,10,5,5,Improved
+Q072,Customer service procedures,test,Is there a discount available for university students?,6,5,1,Improved
+Q073,Unknown information handling,train,Do you offer international delivery?,6,10,-4,Regressed
+Q079,Unknown information handling,test,Is short-term laptop leasing available for conferences?,6,3,3,Improved
+Q080,Unknown information handling,test,Does TechPoint accept second-hand consoles in part-exchange?,6,5,1,Improved

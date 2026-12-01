@@ -1,0 +1,11 @@
+Parameter,Value
+Rank,8
+Alpha,16
+Scaling factor,2.0
+Dropout,0.05
+Target modules,"q_proj, v_proj"
+Bias,none
+Task type,CAUSAL_LM
+Quantisation,False
+Precision,FP32
+Expected adapter parameters,819200

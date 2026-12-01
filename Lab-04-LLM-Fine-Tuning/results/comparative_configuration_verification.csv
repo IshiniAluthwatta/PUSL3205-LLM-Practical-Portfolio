@@ -1,0 +1,13 @@
+Verification,Status
+Base model identifier,Pass
+Base model revision,Pass
+Dataset checksum,Pass
+System instruction,Pass
+Generation configuration,Pass
+Evaluation question identifiers,Pass
+Execution device,Pass
+CPU thread configuration,Pass
+Original baseline responses available,Pass
+LoRA adapters present,Pass
+Training updates completed,Pass
+Model inference mode,Pass

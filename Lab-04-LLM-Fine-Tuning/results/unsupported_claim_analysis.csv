@@ -1,0 +1,7 @@
+Model,Evaluation Group,Responses,Unsupported Claims,Unsupported Claim Rate (%),Unknown Information Applicable,Appropriate Unknown Handling,Inappropriate Unknown Handling,Appropriate Handling Rate (%)
+Original,Overall,30,24,80.0,16,3,13,18.75
+Original,Training,10,7,70.0,4,2,2,50.0
+Original,Independent Test,20,17,85.0,12,1,11,8.333333333333332
+Fine-tuned,Overall,30,25,83.33333333333334,16,1,15,6.25
+Fine-tuned,Training,10,9,90.0,4,0,4,0.0
+Fine-tuned,Independent Test,20,16,80.0,12,1,11,8.333333333333332

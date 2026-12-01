@@ -1,0 +1,12 @@
+Validation,Actual,Expected,Passed,Status
+Required columns,5,5,True,Pass
+Total records,80,80,True,Pass
+Empty values,0,0,True,Pass
+Duplicate IDs,0,0,True,Pass
+Duplicate questions,0,0,True,Pass
+Invalid dataset splits,0,0,True,Pass
+Invalid categories,0,0,True,Pass
+Training records,50,50,True,Pass
+Validation records,10,10,True,Pass
+Test records,20,20,True,Pass
+Category distribution,True,True,True,Pass

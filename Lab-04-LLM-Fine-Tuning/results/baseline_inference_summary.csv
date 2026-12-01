@@ -1,0 +1,3 @@
+split,Questions,Mean_Generated_Tokens,Mean_Generation_Seconds,Minimum_Generation_Seconds,Maximum_Generation_Seconds,EOS_Terminations,Token_Limit_Reached
+test,20,32.1,6.910956840449989,2.67705197900068,13.338390521999827,17,3
+train,10,46.2,10.92015252909996,4.343501711000499,17.145021356999678,7,3

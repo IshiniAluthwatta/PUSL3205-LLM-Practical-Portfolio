@@ -1,0 +1,2 @@
+Completed Epochs,Optimiser Updates,Training Duration (Seconds),Overall Reported Training Loss,Initial Validation Loss,Final Validation Loss,Validation Loss Reduction (%),Initial Derived Perplexity,Final Derived Perplexity,Derived Perplexity Reduction (%),Initial Token Accuracy (%),Final Token Accuracy (%),Token Accuracy Improvement (Percentage Points)
+2.0,50,390.09521390700047,1.6578135776519776,2.0685830116271973,1.7613458633422852,14.852541404332232,7.913601687830493,5.820265407357277,26.452383668644085,59.81036812067032,62.936806082725525,3.1264379620552063

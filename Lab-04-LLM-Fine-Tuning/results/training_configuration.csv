@@ -1,0 +1,19 @@
+Parameter,Value
+Training epochs,2
+Training batch size,1
+Evaluation batch size,1
+Gradient accumulation,2
+Effective batch size,2
+Learning rate,0.0002
+Optimiser,OptimizerNames.ADAMW_TORCH
+Scheduler,SchedulerType.LINEAR
+Maximum sequence length,128
+Completion-only loss,True
+Sequence packing,False
+Gradient checkpointing,False
+FP16,False
+BF16,False
+Execution device,cpu
+Evaluation strategy,Epoch
+Checkpoint strategy,Epoch
+Random seed,42

@@ -1,0 +1,10 @@
+Property,Value
+Model type,llama
+Architecture,LlamaForCausalLM
+Transformer layers,32
+Hidden dimension,960
+Attention heads,15
+Key-value heads,5
+Intermediate dimension,2560
+Vocabulary size,49152
+Maximum context length,8192
