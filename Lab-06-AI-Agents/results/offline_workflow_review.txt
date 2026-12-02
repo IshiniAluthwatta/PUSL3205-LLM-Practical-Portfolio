@@ -1,0 +1,37 @@
+PASS	JS syntax: Validate Calendar Response
+PASS	JS syntax: Normalize General Response
+PASS	JS syntax: Parse Administrative Command
+PASS	JS syntax: Verify Student Match
+PASS	JS syntax: Verify Student Update
+PASS	JS syntax: Verify Document Creation
+PASS	JS syntax: Verify Gmail Delivery Request
+PASS	Parser: Update student | STU002 | Submitted
+PASS	Parser: Update student | STU002 | Pending
+PASS	Parser: Update student | STU002 | Done
+PASS	Parser: Update student | BAD | Pending
+PASS	Parser: Create document | Test | Content
+PASS	Parser: Create document | Test |
+PASS	Parser: Send email | test@example.com | Test | Content
+PASS	Parser: Send email | bad | Test | Content
+PASS	Non-admin route
+PASS	Unique match
+PASS	No match
+PASS	Duplicate ID
+PASS	Student readback matches
+PASS	Student readback mismatch
+PASS	Docs response confirmation
+PASS	Docs response mismatch
+PASS	Gmail accepted message ID
+PASS	Gmail missing ID
+PASS	Calendar actual schedule formatting
+PASS	Calendar no events
+PASS	Calendar creation confirmed
+PASS	Calendar creation rejected
+PASS	Calendar creation mismatch
+PASS	Calendar availability true
+PASS	Calendar availability false
+PASS	Calendar no actual availability call
+PASS	General plain text
+PASS	General None JSON
+PASS	General fake tool JSON
+PASS 36/36

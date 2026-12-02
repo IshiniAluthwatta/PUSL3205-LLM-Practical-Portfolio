@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+*.sqlite
+*.sqlite3
+*.db
+sandbox/
+.n8n/

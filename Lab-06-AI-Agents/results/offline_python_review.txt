@@ -1,0 +1,36 @@
+PASS	Python syntax: agent_core.py
+PASS	Python syntax: calendar_tools.py
+PASS	Python syntax: desktop_tools.py
+PASS	Python syntax: memory_tools.py
+PASS	Python syntax: part_a_desktop_agent.py
+PASS	Python syntax: part_b_memory_agent.py
+PASS	Python syntax: part_c_rag_agent.py
+PASS	Python syntax: part_d_calendar_agent.py
+PASS	Python syntax: rag_tools.py
+PASS	Python syntax: university_rag_api.py
+PASS	File creation and content
+PASS	Existing file preserved
+PASS	Path traversal blocked
+PASS	File search
+PASS	Invalid extension blocked
+PASS	Division by zero blocked before GUI
+PASS	Invalid calculator expression blocked
+PASS	Date/time contains timezone offset
+PASS	System information
+PASS	SQLite storage and retrieval
+PASS	SQLite update
+PASS	Unknown memory
+PASS	SQLite restart/reopen persistence
+PASS	RAG empty input rejected
+PASS	RAG invalid k rejected
+PASS	Calendar valid interval (isolated helper)
+PASS	Calendar reversed interval (isolated helper)
+PASS	Calendar invalid timestamp (isolated helper)
+PASS	Calendar blank title (isolated helper)
+PASS	Workflow graph: 01_simple_workflow.json.json
+PASS	Workflow graph: 02_ai_agent_basic.json
+PASS	Workflow graph: 03_ai_agent_calendar_retrieval.json
+PASS	Workflow graph: 04_ai_agent_intent_routing.json
+PASS	Workflow graph: 05_ai_agent_calendar_creation.json
+PASS	Workflow graph: Lab06_Intelligent_University_Assistant_Final.json
+PASS 35/35

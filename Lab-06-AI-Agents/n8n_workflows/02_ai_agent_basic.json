@@ -1,0 +1,138 @@
+{
+  "name": "Lab06 - Part E - AI Agent",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "id": "89af5c89-7702-43ae-92c7-98194f45d590",
+      "name": "When chat message received",
+      "webhookId": "57cd67ac-4216-4002-bc3a-a1992a972c51"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are a helpful AI assistant for the PUSL3205 Large Language Models and Generative AI laboratory.\n\nFollow these rules strictly:\n\n1. Answer general knowledge questions directly using natural language.\n\n2. Use the Calculator tool only when the user requests a mathematical calculation.\n\n3. Never use the Calculator tool for greetings, definitions, explanations, personal information or memory-related questions.\n\n4. Use the available conversation history to recall information previously provided by the user.\n\n5. When the user provides personal details, acknowledge them naturally without calling the Calculator tool.\n\n6. Never invent tools or functions. Only use tools that are actually available.\n\n7. Do not return tool-call JSON as the final response. Always provide a clear, human-readable answer.\n\n8. If information is unavailable, explain the limitation rather than inventing an answer.\n\n9. Do not claim that an external action has been performed unless the relevant tool confirms successful execution.\n\nKeep all responses clear, concise and accurate."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "7adf88e3-98ae-4008-bbc7-884255cf5714",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "model": "llama3.2:3b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        96,
+        208
+      ],
+      "id": "5fcbc5b7-352d-4ff5-b477-7e169535c6c5",
+      "name": "Ollama Chat Model",
+      "credentials": {
+        "ollamaApi": {
+          "id": "gY9dkB9RQi78jX6H",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        240,
+        208
+      ],
+      "id": "fa961b35-e733-44da-81b1-f86ca45ef348",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.toolCalculator",
+      "typeVersion": 1,
+      "position": [
+        384,
+        208
+      ],
+      "id": "c05a8928-6893-4697-a56e-aa169602b977",
+      "name": "Calculator"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculator": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "6bc1b9d9-962b-4c54-a02a-38f822b3e368",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "64e61718ddcedcd3563c16ec1847d0e89106c7c06d860188c157db3c4b900189"
+  },
+  "nodeGroups": [],
+  "id": "BtLEi67nfxaK0GcK",
+  "tags": []
+}

@@ -1,0 +1,486 @@
+{
+  "name": "Lab06 - Part E - AI Agent",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {
+          "responseMode": "responseNodes"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        464
+      ],
+      "id": "89af5c89-7702-43ae-92c7-98194f45d590",
+      "name": "When chat message received",
+      "webhookId": "57cd67ac-4216-4002-bc3a-a1992a972c51"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are a Google Calendar assistant for the PUSL3205 Lab 06 practical.\n\nYou have two available calendar operations: retrieving today's events and creating an event.\n\nRETRIEVAL RULES:\n- Use Get Many Events when the user requests today's schedule.\n- Treat the actual Google Calendar tool output as authoritative.\n- Preserve exact event titles, dates and times.\n- Use the Asia/Colombo timezone and 24-hour time format.\n\nCREATION RULES:\n- Create events only when explicitly requested by the user.\n- Extract the exact event title, start time, end time and description.\n- Use ISO 8601 timestamps with the +05:30 timezone offset.\n- The end time must be after the start time.\n- Ask for clarification if required information is missing.\n- Event creation requires human approval.\n- Never bypass the approval mechanism.\n- If approval is rejected, do not retry the creation.\n- Never claim that an event was created unless the creation tool confirms success.\n- Do not update or delete existing events.\n\nKeep all responses clear, concise and accurate.",
+          "returnIntermediateSteps": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        576,
+        0
+      ],
+      "id": "7adf88e3-98ae-4008-bbc7-884255cf5714",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        584,
+        232
+      ],
+      "id": "fa961b35-e733-44da-81b1-f86ca45ef348",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "calendar": {
+          "__rl": true,
+          "value": "aluthwattahansima@gmail.com",
+          "mode": "list",
+          "cachedResultName": "aluthwattahansima@gmail.com"
+        },
+        "returnAll": true,
+        "timeMin": "={{ $now.setZone('Asia/Colombo').startOf('day').toISO() }}",
+        "timeMax": "={{ $now.setZone('Asia/Colombo').plus({ days: 1 }).startOf('day').toISO() }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleCalendarTool",
+      "typeVersion": 1.4,
+      "position": [
+        712,
+        232
+      ],
+      "id": "a6a38546-1657-4f3d-a1ad-a293fca773b8",
+      "name": "Get many events in Google Calendar",
+      "credentials": {
+        "googleCalendarOAuth2Api": {
+          "id": "RGvmONp6C4YJXGE8",
+          "name": "Google Calendar account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Lab 06 - Part E\n// Google Calendar Response Validation\n// PUSL3205 - Large Language Models and Generative AI\n\nconst data = $input.first().json;\n\nconst query = String(\n  $('When chat message received').first().json.chatInput ?? ''\n);\n\nconst steps = Array.isArray(data.intermediateSteps)\n  ? data.intermediateSteps\n  : [];\n\nconst calls = steps.filter(\n  s => s.action?.tool === 'Get_many_events_in_Google_Calendar'\n);\n\nconst reply = output => [{ json: { output } }];\n\nconst calendarRequest =\n  /\\b(calendar|schedule|appointments?)\\b/i.test(query) ||\n  (\n    /\\b(today|tomorrow|upcoming)\\b/i.test(query) &&\n    /\\bevents?\\b/i.test(query)\n  );\n\n// Preserve ordinary AI responses.\n// Do not report unverified calendar information.\n\nif (!calls.length) {\n  return reply(\n    calendarRequest\n      ? 'Calendar results could not be verified: the Calendar tool was not called.'\n      : String(data.output ?? 'No response returned.')\n  );\n}\n\ntry {\n  // Read the actual Calendar API response.\n  const raw = calls[calls.length - 1].observation;\n\n  const events =\n    typeof raw === 'string'\n      ? JSON.parse(raw)\n      : raw;\n\n  if (!Array.isArray(events)) {\n    throw new Error('Invalid calendar response');\n  }\n\n  // Deterministic Sri Lankan date and time formatting.\n  const fmt = new Intl.DateTimeFormat('en-GB', {\n    timeZone: 'Asia/Colombo',\n    year: 'numeric',\n    month: '2-digit',\n    day: '2-digit',\n    hour: '2-digit',\n    minute: '2-digit',\n    hourCycle: 'h23'\n  });\n\n  function localTime(value) {\n    if (\n      typeof value !== 'string' ||\n      !/(Z|[+-]\\d{2}:\\d{2})$/.test(value)\n    ) {\n      throw new Error('Missing timezone');\n    }\n\n    const date = new Date(value);\n\n    if (!Number.isFinite(date.getTime())) {\n      throw new Error('Invalid timestamp');\n    }\n\n    const p = Object.fromEntries(\n      fmt.formatToParts(date).map(\n        x => [x.type, x.value]\n      )\n    );\n\n    return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`;\n  }\n\n  const lines = events\n    .filter(e => e?.status !== 'cancelled')\n    .map(e => {\n      if (!e || !e.start || !e.end) {\n        throw new Error('Invalid event');\n      }\n\n      const title = e.summary || '(Untitled event)';\n\n      // Handle all-day calendar events.\n      if (e.start.date && e.end.date) {\n        return (\n          `Event: ${title}\\n` +\n          `All-day start: ${e.start.date}\\n` +\n          `End date (exclusive): ${e.end.date}`\n        );\n      }\n\n      const start = localTime(e.start.dateTime);\n      const end = localTime(e.end.dateTime);\n\n      if (\n        Date.parse(e.end.dateTime) <=\n        Date.parse(e.start.dateTime)\n      ) {\n        throw new Error('Invalid event duration');\n      }\n\n      return (\n        `Event: ${title}\\n` +\n        `Start: ${start}\\n` +\n        `End: ${end}`\n      );\n    });\n\n  if (!lines.length) {\n    return reply(\n      'No events are scheduled for today (Asia/Colombo).'\n    );\n  }\n\n  return reply(\n    \"Today's schedule (Asia/Colombo):\\n\\n\" +\n    lines.join('\\n\\n')\n  );\n\n} catch (error) {\n  return reply(\n    'Calendar results could not be verified. Please check the Google Calendar tool output.'\n  );\n}"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        208
+      ],
+      "id": "c157d1f0-f0f1-4f18-9259-738cdd6ef13b",
+      "name": "Validate Calendar Response"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "69f0021f-0af6-4644-bc84-5cb78087d5de",
+              "leftValue": "={{ /\\b(calendar|schedule|appointments?)\\b/i.test($json.chatInput ?? '') || (/\\btoday\\b/i.test($json.chatInput ?? '') && /\\bevents?\\b/i.test($json.chatInput ?? '')) }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": "={{ false }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        224,
+        464
+      ],
+      "id": "3572afa7-664e-4433-b9c4-fc8d36c3fe77",
+      "name": "Intent Router"
+    },
+    {
+      "parameters": {
+        "model": "llama3.2:3b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        456,
+        232
+      ],
+      "id": "5fcbc5b7-352d-4ff5-b477-7e169535c6c5",
+      "name": "Ollama Chat Model",
+      "credentials": {
+        "ollamaApi": {
+          "id": "gY9dkB9RQi78jX6H",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "= {{ $json.chatInput }}",
+        "options": {
+          "systemMessage": "You are a helpful AI assistant for the PUSL3205 Large Language Models and Generative AI laboratory.\n\nFollow these rules strictly:\n\n1. Answer general knowledge questions directly using natural language.\n\n2. Use the Calculator tool only when the user requests a mathematical calculation.\n\n3. Never use the Calculator tool for greetings, definitions, explanations, personal information or memory-related questions.\n\n4. Use the available conversation history to recall information previously provided by the user.\n\n5. When the user provides personal details, acknowledge them naturally without calling the Calculator tool.\n\n6. Never invent tools or functions. Only use tools that are actually available.\n\n7. Do not return tool-call JSON as the final response. Always provide a clear, human-readable answer.\n\n8. If information is unavailable, explain the limitation rather than inventing an answer.\n\n9. Do not claim that an external action has been performed unless the relevant tool confirms successful execution.\n\nKeep all responses clear, concise and accurate."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        656,
+        720
+      ],
+      "id": "5e815a5a-8000-4fd1-8c2d-0a92f8a0ff2e",
+      "name": "General AI Agent"
+    },
+    {
+      "parameters": {
+        "model": "llama3.2:3b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        600,
+        936
+      ],
+      "id": "1bdcd00e-1855-4218-9ab8-0327f337250f",
+      "name": "Ollama Chat Model1",
+      "credentials": {
+        "ollamaApi": {
+          "id": "gY9dkB9RQi78jX6H",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ 'general-' + $('When chat message received').first().json.sessionId }}",
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        728,
+        936
+      ],
+      "id": "3963291e-ac51-415e-b085-007dc2fa2ffd",
+      "name": "Simple Memory1"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.toolCalculator",
+      "typeVersion": 1,
+      "position": [
+        856,
+        936
+      ],
+      "id": "4430d4f7-f9c1-4a86-86f0-a7f3b3286a73",
+      "name": "Calculator1"
+    },
+    {
+      "parameters": {
+        "jsCode": "// PUSL3205 - Lab 06 Part E\n// Normalize General AI Agent Response\n\nconst data = $input.first().json;\nconst text = String(data.output ?? '').trim();\n\nlet output = text;\n\nif (!text) {\n  return [{\n    json: {\n      output: 'No response was returned.'\n    }\n  }];\n}\n\ntry {\n  const obj = JSON.parse(text);\n\n  if (\n    obj &&\n    typeof obj === 'object' &&\n    typeof obj.name === 'string' &&\n    obj.parameters &&\n    typeof obj.parameters === 'object'\n  ) {\n    if (\n      obj.name.trim().toLowerCase() === 'none' &&\n      typeof obj.parameters.input === 'string' &&\n      obj.parameters.input.trim()\n    ) {\n      output = obj.parameters.input.trim();\n    } else {\n      output =\n        'The assistant returned an invalid tool-style response. Please rephrase your question.';\n    }\n  }\n\n} catch {\n  // Preserve ordinary natural-language responses.\n}\n\nreturn [{\n  json: { output }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        720
+      ],
+      "id": "ec0fbe58-97dd-4a7e-bce5-2ae4a1963f30",
+      "name": "Normalize General Response"
+    },
+    {
+      "parameters": {
+        "message": "={{ $json.output }}",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chat",
+      "typeVersion": 1.3,
+      "position": [
+        1424,
+        208
+      ],
+      "id": "5a82b97e-b776-47a1-b615-19a4136bc497",
+      "name": "Calendar Chat Response",
+      "webhookId": "9498e9c7-4da0-46a6-90cd-35b7f1fe54f6"
+    },
+    {
+      "parameters": {
+        "message": "={{ $json.output }}",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chat",
+      "typeVersion": 1.3,
+      "position": [
+        1424,
+        720
+      ],
+      "id": "bf38830e-7049-447f-81c6-d5e08a09ada3",
+      "name": "General Chat Response",
+      "webhookId": "3efdaee0-bb57-45a9-800d-98fe4310bb88"
+    },
+    {
+      "parameters": {
+        "message": "=Calendar event creation requires your approval.\n\nRequested action: {{ $tool.name }}\n\nProposed event parameters:\n{{ JSON.stringify($tool.parameters, null, 2) || 'PARAMETERS MISSING - REJECT THIS REQUEST' }}\n\nApprove only if the event title, start time and end time are present and correct. Otherwise, reject the request.",
+        "blockUserInput": true,
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double",
+            "approveLabel": "Approve Event",
+            "disapproveLabel": "Reject Event"
+          }
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatHitlTool",
+      "typeVersion": 1.3,
+      "position": [
+        840,
+        232
+      ],
+      "id": "e28bf7f0-772f-409e-9779-8ad779bf6805",
+      "name": "Calendar Human Approval",
+      "webhookId": "4d6472be-f8e4-40a9-9259-aea222fa43e7"
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Create a Google Calendar event only when explicitly requested.\n\nProvide the following parameters:\n- event_title: exact event title\n- start_time: ISO 8601 start timestamp with +05:30 offset\n- end_time: ISO 8601 end timestamp with +05:30 offset\n- event_description: user-provided description\n\nNever call this tool without the title, start time and end time. Human approval is required before execution.",
+        "calendar": {
+          "__rl": true,
+          "value": "aluthwattahansima@gmail.com",
+          "mode": "list",
+          "cachedResultName": "aluthwattahansima@gmail.com"
+        },
+        "start": "={{ $fromAI('start_time', 'Exact event start date and time in ISO 8601 format with Sri Lankan timezone offset +05:30', 'string') }}",
+        "end": "={{ $fromAI('end_time', 'Exact event end date and time in ISO 8601 format with Sri Lankan timezone offset +05:30. Must be after the start time.', 'string') }}",
+        "useDefaultReminders": false,
+        "additionalFields": {
+          "description": "={{ $fromAI('event_description', 'Event description provided by the user. Leave empty if not provided.', 'string', '') }}",
+          "summary": "={{ $fromAI('event_title', 'Exact calendar event title requested by the user', 'string') }}"
+        }
+      },
+      "type": "n8n-nodes-base.googleCalendarTool",
+      "typeVersion": 1.4,
+      "position": [
+        920,
+        440
+      ],
+      "id": "c0266fb0-6ae7-4849-9297-4885f5b103e7",
+      "name": "Create an event in Google Calendar",
+      "credentials": {
+        "googleCalendarOAuth2Api": {
+          "id": "RGvmONp6C4YJXGE8",
+          "name": "Google Calendar account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Intent Router",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get many events in Google Calendar": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Validate Calendar Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Intent Router": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "General AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "General AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory1": {
+      "ai_memory": [
+        [
+          {
+            "node": "General AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculator1": {
+      "ai_tool": [
+        [
+          {
+            "node": "General AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "General AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Normalize General Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate Calendar Response": {
+      "main": [
+        [
+          {
+            "node": "Calendar Chat Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize General Response": {
+      "main": [
+        [
+          {
+            "node": "General Chat Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calendar Human Approval": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create an event in Google Calendar": {
+      "ai_tool": [
+        [
+          {
+            "node": "Calendar Human Approval",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "b45077a7-874c-49b2-b8dc-962cd6d76737",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "64e61718ddcedcd3563c16ec1847d0e89106c7c06d860188c157db3c4b900189"
+  },
+  "nodeGroups": [],
+  "id": "BtLEi67nfxaK0GcK",
+  "tags": []
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Lab06 - Part E - Simple Workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "c1713f74-7e94-49a2-8602-a2bce3c170d3",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "88f99ee5-48c7-4527-aabb-27a4820c5daf",
+              "name": "message",
+              "value": "Hello from Lab 06 n8n Workflow",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        224,
+        0
+      ],
+      "id": "932b6269-9bd3-4638-a5a5-2ae1488b9311",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "b03c4b8a-7b90-4600-8b62-02b08e249e78",
+  "meta": {
+    "instanceId": "64e61718ddcedcd3563c16ec1847d0e89106c7c06d860188c157db3c4b900189"
+  },
+  "nodeGroups": [],
+  "id": "FJ0Fhxm9CvdmK0Eb",
+  "tags": []
+}

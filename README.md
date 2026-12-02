@@ -30,7 +30,7 @@ and learning outcomes.
 | 03 | [Developing a Tiny Transformer Language Model](./Lab-03-Tiny-Transformer/) | Completed |
 | 04 | [Fine-Tuning an LLM Using LoRA/QLoRA](./Lab-04-LLM-Fine-Tuning/) | Completed |
 | 05 | [RAG Architecture](./Lab-05-RAG-Architecture/) | Completed |
-| 06 | [Building an Intelligent University Assistant](./Lab-06-AI-Agents/) | Pending |
+| 06 | [Building an Intelligent University Assistant](./Lab-06-AI-Agents/) | Completed |
 
 ## Portfolio Documentation
 
